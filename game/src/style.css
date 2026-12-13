@@ -1,0 +1,30 @@
+/* Dawn Ledger page shell: one centred canvas, nothing over the water. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #0b1620; }
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  font-family: Georgia, "Times New Roman", serif;
+}
+#stage { position: relative; width: min(1280px, 100vw); }
+#lake {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55);
+  cursor: crosshair;
+  touch-action: none;
+  user-select: none;
+}
+#fallback {
+  position: absolute;
+  inset: auto 16px 10px 16px;
+  margin: 0;
+  color: #cfe3ee;
+  font-size: 13px;
+  text-align: center;
+  opacity: 0;
+  pointer-events: none;
+}
